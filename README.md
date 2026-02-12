@@ -1,6 +1,6 @@
 # PySpark In-Depth Practice
 
-This repository contains Databricks notebooks and resources for practicing PySpark concepts and functions.
+This repository contains Databricks notebook and resources for practicing PySpark concepts and functions.
 
 ## Overview
 
@@ -8,7 +8,7 @@ A comprehensive collection of PySpark examples and exercises covering essential 
 
 ## Contents
 
-- **Databricks Notebooks**: Interactive notebooks demonstrating PySpark concepts
+- **Databricks Notebook**: Interactive notebooks demonstrating PySpark concepts
 - **Core Topics**: 
   - DataFrame operations
   - Data transformations and actions
@@ -16,12 +16,8 @@ A comprehensive collection of PySpark examples and exercises covering essential 
   - Joins and data manipulation
   - Performance optimization
   - SQL operations
+  - Much more ...
 
-## Prerequisites
-
-- Apache Spark 3.x
-- Python 3.7+
-- Databricks workspace (optional, for running notebooks)
 
 ## Getting Started
 
@@ -30,11 +26,6 @@ A comprehensive collection of PySpark examples and exercises covering essential 
 3. Attach to a Spark cluster
 4. Run and experiment with the examples
 
-## Technologies
-
-- **Apache Spark**: Distributed data processing framework
-- **PySpark**: Python API for Spark
-- **Databricks**: Collaborative notebook environment
 
 ## License
 
